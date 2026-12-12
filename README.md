@@ -2,6 +2,16 @@
 
 A multi-currency personal finance and expense analytics backend built with **Java 17**, **Spring Boot**, **PostgreSQL**, and **JUnit 5**. FinTrack Pro combines a normalized 3NF relational schema with Object-Oriented design patterns and a resilient hybrid AI/rule-based transaction categorization engine.
 
+## Demo Preview
+
+### 1. REST API & Monthly Budget Analytics Response
+<img width="743" height="928" alt="image" src="https://github.com/user-attachments/assets/d0d8dc4e-a2f8-4707-8629-12d63b56a0a5" />
+
+### 2. Automated JUnit 5 Test Suite & Rule-Engine Fallback
+<img width="1860" height="645" alt="image" src="https://github.com/user-attachments/assets/74a9ab67-1073-4eda-a49d-b8f40f2fc136" />
+
+
+
 ## Core Engineering Highlights
 
 - **Strategy & Factory Design Patterns (`com.fintrack.pro.strategy`):**
